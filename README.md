@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Keith Looi, quantitative trading and risk" />
+  <img src="./assets/header.svg" width="100%" alt="Keith Looi, Quantitative Trading and Risk" />
 </p>
 
 <p align="center">
@@ -17,12 +17,47 @@
 
 ## About
 
-I study Actuarial Studies at **UNSW Sydney** and spend most of my project time on **trading and risk**: quoting options, hedging them and checking whether risk models hold up when markets break.
+I study Actuarial Studies at **UNSW Sydney** and spend most of my project time on **Trading and Risk**: quoting options, hedging them and checking whether risk models hold up when markets break.
 
 - 📉 Latest project: a [Value-at-Risk backtest](https://github.com/ObviouslyNotKero/LLQARVAR) where the newer model lost to GARCH.
 - 🏆 1st place in the trading simulation at the Citadel Securities Trading Invitational (2025).
-- 🧾 Incoming Actuarial Intern at PwC Singapore, January to April 2027.
 - 🌏 Based between Singapore and Sydney.
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Experience
+
+**PwC Singapore** · Incoming Actuarial Intern, Financial Services Assurance<br>
+`Jan to Apr 2027`
+
+- Joining the team that supports actuarial audit work for life insurance clients.
+
+**Avallis Investments, Singapore** · Investment Analyst Intern<br>
+`Dec 2025 to Feb 2026`
+
+- Researched emerging-market industries and assessed their political and regulatory risk.
+- Built an automated portfolio tracker in Bloomberg PORT and Excel to replace manual updates.
+
+**Republic of Singapore Air Force** · Administrative Support Assistant<br>
+`Feb 2024 to Jan 2025`
+
+- Managed operations and data for more than 150 personnel.
+
+**Republic of Singapore Air Force** · Simulator Pilot, Air Battle Management<br>
+`Jan 2023 to Feb 2024`
+
+- Flew up to four simulated pilots at once to train a class of about 10 controller trainees.
+
+### Education
+
+**UNSW Sydney** · Bachelor of Actuarial Studies
+
+- Courses include Financial Mathematics, Probability and Mathematical Statistics, Data and Algorithms in Trading.
+
+### Awards
+
+- 1st place, trading simulation, Citadel Securities Trading Invitational (2025)
+- 4th place, Box Lacrosse Nationals, New South Wales team
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -33,8 +68,7 @@ I study Actuarial Studies at **UNSW Sydney** and spend most of my project time o
   <a href="./docs/TRADING.md"><img src="./assets/card-trading.svg" width="49%" alt="Trading" /></a>
 </p>
 <p align="center">
-  <a href="./docs/MARKETS.md"><img src="./assets/card-markets.svg" width="49%" alt="Markets" /></a>
-  <a href="./docs/EXPERIENCE.md"><img src="./assets/card-experience.svg" width="49%" alt="Experience" /></a>
+  <a href="./docs/MARKETS.md"><img src="./assets/card-markets-wide.svg" width="99%" alt="Markets" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
