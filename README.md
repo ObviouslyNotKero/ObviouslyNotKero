@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ObviouslyNotKero">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=4C8DFF&center=true&vCenter=true&width=760&height=40&lines=Options+market+making+and+delta+hedging;Value-at-Risk+backtesting+through+crises;ETF%2C+futures+and+basket+arbitrage" alt="Options market making, Value-at-Risk backtesting and ETF arbitrage" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=4C8DFF&center=true&vCenter=true&width=760&height=40&lines=Options+market+making+and+delta+hedging;Bank+deposit+outflow+forecasting;Value-at-Risk+backtesting+through+crises;ETF%2C+futures+and+basket+arbitrage" alt="Options market making, bank deposit outflow forecasting, Value-at-Risk backtesting and ETF arbitrage" />
   </a>
 </p>
 
@@ -19,7 +19,7 @@
 
 I study Actuarial Studies at **UNSW Sydney** and spend most of my project time on **Trading and Risk**: quoting options, hedging them and checking whether risk models hold up when markets break.
 
-- 📉 Latest project: a [Value-at-Risk backtest](https://github.com/ObviouslyNotKero/LLQARVAR) where the newer model lost to GARCH.
+- 📉 Latest project: [forecasting how much of its deposits a bank could lose](https://github.com/ObviouslyNotKero/LLQARVAR/tree/main/deposits), with a live forecast for 2026 Q4 published before the quarter ended.
 - 🏆 1st place in the trading simulation at the Citadel Securities Trading Invitational (2025).
 - 🌏 Based between Singapore and Sydney.
 
@@ -96,9 +96,9 @@ I study Actuarial Studies at **UNSW Sydney** and spend most of my project time o
 <tr>
 <td width="50%" valign="top">
 
-**[LLQAR vs GARCH](https://github.com/ObviouslyNotKero/LLQARVAR)**
+**[LLQAR for tail risk](https://github.com/ObviouslyNotKero/LLQARVAR)**
 
-Does a 2024 nonparametric model forecast tail risk better than GARCH? On Bitcoin, Ethereum, Tesla and the S&P 500, it did not.
+A 2024 tail-risk model lost to GARCH on daily VaR. Moved to US bank deposits, it beat one fixed level by 20% on 202,357 unseen bank-quarters, although a simple table came close.
 
 `research · 2026`
 

@@ -6,6 +6,28 @@
 
 # Research
 
+## Bank deposit outflows
+
+**[Code, data and full results](https://github.com/ObviouslyNotKero/LLQARVAR/tree/main/deposits)**
+
+**Question:** given how a US bank's deposits moved last quarter, how much could it lose next quarter in a 1-in-100 case?
+
+**Why this problem:** LLQAR learns from similar past cases. Daily VaR gave it too few of them after a large move. Bank filings give it thousands.
+
+**Setup**
+- Public FDIC filings from 1992 to 2026, with mergers and branch sales removed.
+- Tested on 202,357 bank-quarters from 2016 to 2026, using models fitted on earlier quarters only.
+- Compared with a fixed level, straight and V-shaped lines, a table of past growth, volatility scaling and LightGBM.
+
+![Worst 1% outflow against last quarter's growth](https://raw.githubusercontent.com/ObviouslyNotKero/LLQARVAR/main/deposits/figures/u_shape.png)
+
+**Result:** the risk is U-shaped. Banks that just shrank fast and banks that just grew fast both face much larger worst-case losses than stable ones.
+- LLQAR's 99% pinball loss was 20.1% below one fixed level and 16.8% below a straight line.
+- A simple table came within 0.5%, so the finding is the shape more than the model.
+- It would not have caught 2023. First Republic lost 40.8% of its deposits and the model's worst case was 9.9%.
+
+**Next:** a [forecast for 2026 Q4](https://github.com/ObviouslyNotKero/LLQARVAR/blob/main/deposits/README.md#live-forecast-for-2026-q4) was published before the quarter ended, with the scoring rules fixed in advance.
+
 ## LLQAR vs GARCH
 
 **[Code, data and full results](https://github.com/ObviouslyNotKero/LLQARVAR)**
