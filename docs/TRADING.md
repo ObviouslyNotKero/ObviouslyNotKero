@@ -28,4 +28,4 @@ Two-person team, 2026. Reached the final round and finished in the top 15%.
 - **Options:** estimated implied volatility per strike and quoted around a Black-Scholes fair value, hedging net delta in the underlying.
 - **Backtesting:** replayed order books and trades tick by tick to tune quoting parameters.
 
-We designed the strategy and directed the build. Most of the code was written with AI assistance.
+We designed the strategy and directed the build.
