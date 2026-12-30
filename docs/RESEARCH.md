@@ -47,4 +47,4 @@
 - Both coverage tests rejected it in 8 of 8 cases.
 - In the COVID crash it breached 99% VaR on 13.8% of days for the S&P 500 and Tesla, against 3% to 5% for GARCH.
 
-This is a partial replication, since the paper leaves parts of the weighting open to interpretation. I chose the paper, framed the question and directed the tests. The code was written with AI assistance.
+This is a partial replication, since the paper leaves parts of the weighting open to interpretation.
